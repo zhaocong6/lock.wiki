@@ -2,7 +2,9 @@
     请安装好所有依赖,并且成功hello world
 
 # lock() 抢占锁
-    
+## 适用环境
+    在同一时间不能有两次并发的系统,如:用户支付,用户抽奖
+## 代码
     $lock->lock(function($redis){
             echo 'hello world!';
         }, $lock_val);
