@@ -1,3 +1,6 @@
+# 开始使用
+    以下我认为你已经安装好所有依赖,并且成功hello world
+
 # lock() 抢占锁
     
     $lock->lock(function($redis){
