@@ -16,6 +16,7 @@
 
         'user:pay'
         该锁含义:锁住所有用户模块支付功能
+
     $expiration
         单个锁进程的最大占锁时间,防止死锁
 
@@ -36,6 +37,7 @@
 
         'user:pay'
         该锁含义:锁住所有用户模块支付功能
+
     $expiration
         单个锁进程的最大占锁时间,防止死锁
     $max_queue_process
