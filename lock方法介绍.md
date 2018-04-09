@@ -5,7 +5,7 @@
 ## 适用环境
     在同一时间不能有两次并发的系统,如:用户支付,用户抽奖
     拒绝恶意用户的并发请求
-## 代码
+## 参数
     lock(closure $closure, string $lock_val, int $expiration = 60);
 
     $closure
@@ -22,7 +22,10 @@
     特点:性能好, 并发高
     缺点:当一个进程获得抢占锁后,其他进程将全被拒绝
 # queueLock() 队列锁
-
+## 适用环境
+    在同一时间允许多次并发的系统,如:秒杀
+    为了提升接口性能, 建议和异步队列配合使用
+## 参数
     queueLock(closure $closure, string $lock_val, int $expiration = 60, int $max_queue_process = 100, int $wait_time);
     
     $closure
